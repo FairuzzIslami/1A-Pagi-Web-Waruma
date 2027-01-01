@@ -17,7 +17,6 @@ class DatabaseSeeder extends Seeder
             KategoriSeeder::class,
             SatuanSeeder::class,
             BarangSeeder::class,
-            TransaksiSeeder::class,
         ]);
     }
 }
