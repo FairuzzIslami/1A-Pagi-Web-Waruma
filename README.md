@@ -4,7 +4,7 @@
 
 <p align="center"> Aplikasi web <em>Point of Sale</em> (POS) dan manajemen inventaris yang dirancang untuk mendigitalisasi operasional warung—mulai dari transaksi kasir, pemantauan stok otomatis, pencatatan histori pembelian stok & kedaluwarsa, hingga laporan laba rugi siap ekspor. </p>
 
-<p align="center"> <a href="#-tentang-proyek">Tentang</a> • <a href="#-fitur-utama">Fitur</a> • <a href="#-tech-stack">Teknologi</a> • <a href="#-skema-database">Database</a> • <a href="#-struktur-direktori">Struktur</a> • <a href="#-instalasi-lokal">Instalasi</a> • <a href="#-akses--akun">Akses</a> </p>
+<p align="center"> <a href="#-tentang-proyek">Tentang</a> • <a href="#-fitur-utama">Fitur</a> • <a href="#tampilan-aplikasi">Tampilan Aplikasi</a> • <a href="#-tech-stack">Teknologi</a> • <a href="#-skema-database">Database</a> • <a href="#-struktur-direktori">Struktur</a> • <a href="#-instalasi-lokal">Instalasi</a> • <a href="#-akses--akun">Akses</a> </p>
 
 ---
 
@@ -38,6 +38,30 @@ Pengelolaan warung secara manual sering terkendala pada pencatatan stok keluar-m
 * **Laporan Laba Rugi & Grafik:** Analisis keuangan berdasarkan rentang waktu (hari ini, minggu ini, bulan ini, semua data, atau tanggal kustom), visualisasi grafik laba per kategori utama, dan pencarian riwayat struk.
 * **Ekspor Laporan Excel:** Unduh rincian transaksi sesuai periode terpilih dalam format `.xlsx` melalui library Laravel Excel.
 * **Pengaturan Profil:** Pembaruan username, foto profil, dan kata sandi pengguna.
+
+---
+
+## Tampilan Aplikasi
+
+| Beranda | Katalog Publik |
+| :---: | :---: |
+| <img src="public/assets/screenshots/01-beranda.png" alt="Beranda WaruMa" width="100%"> | <img src="public/assets/screenshots/02-katalog-publik.png" alt="Katalog publik WaruMa" width="100%"> |
+| Beranda menampilkan profil warung, alamat, kontak, dan jam operasional. | Katalog publik menyediakan pencarian, filter kategori, harga, dan status stok terkini. |
+
+| Login | Dashboard Admin |
+| :---: | :---: |
+| <img src="public/assets/screenshots/03-login.png" alt="Login WaruMa" width="100%"> | <img src="public/assets/screenshots/04-dashboard.png" alt="Dashboard admin WaruMa" width="100%"> |
+| Halaman login memberi akses khusus pemilik warung ke panel admin. | Dashboard merangkum omzet, laba bersih, katalog, dan peringatan stok menipis. |
+
+| Kelola Barang | Kasir POS |
+| :---: | :---: |
+| <img src="public/assets/screenshots/05-kelola-barang.png" alt="Daftar barang WaruMa" width="100%"> | <img src="public/assets/screenshots/06-pos-kasir.png" alt="Kasir POS WaruMa" width="100%"> |
+| Daftar barang menampilkan stok, harga, kategori, dan status inventaris. | Kasir POS menampilkan katalog produk dan keranjang pembayaran sebelum transaksi disimpan. |
+
+| Laporan Laba Rugi | |
+| :---: | :---: |
+| <img src="public/assets/screenshots/07-laporan-laba.png" alt="Laporan laba rugi WaruMa" width="100%"> | |
+| Laporan keuangan menampilkan ringkasan omzet, HPP, laba bersih, dan grafik keuntungan per kategori. | |
 
 ---
 

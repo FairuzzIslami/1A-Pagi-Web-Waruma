@@ -196,13 +196,12 @@
                                 <td class="p-3 text-center text-xs font-extrabold whitespace-nowrap">{{ $item->stok }}</td>
                                 <td class="p-3 text-center text-xs text-gray-500 font-semibold whitespace-nowrap">{{ $item->min_stok }}</td>
                                 <td class="p-3 text-center text-[11px] font-bold whitespace-nowrap">
-                                    @if($item->tanggal_kadaluarsa)
+                                    @if($item->stok > 0 && $item->tanggal_kadaluarsa && $item->tanggal_kadaluarsa->gt(today()))
                                         @php
                                             $exp = \Carbon\Carbon::parse($item->tanggal_kadaluarsa);
-                                            $isExpired = $exp->isPast();
-                                            $isNearExpired = !$isExpired && $exp->diffInDays(now()) <= 30;
+                                            $isNearExpired = $exp->diffInDays(now()) <= 30;
                                         @endphp
-                                        <span class="px-2 py-0.5 rounded border-[1.5px] {{ $isExpired ? 'border-red-700 bg-red-100 text-red-700' : ($isNearExpired ? 'border-amber-700 bg-amber-100 text-amber-800' : 'border-secondary bg-gray-100 text-secondary') }}">
+                                        <span class="px-2 py-0.5 rounded border-[1.5px] {{ $isNearExpired ? 'border-amber-700 bg-amber-100 text-amber-800' : 'border-secondary bg-gray-100 text-secondary' }}">
                                             {{ $exp->format('d/m/Y') }}
                                         </span>
                                     @else
